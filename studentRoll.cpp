@@ -49,6 +49,7 @@ StudentRoll::~StudentRoll() {
   Node *d = head;
   while (d != NULL) {
     Node *next = d->next;
+    delete d->s;
     delete d;
     d = next;
   }
@@ -67,6 +68,7 @@ StudentRoll & StudentRoll::operator =(const StudentRoll &right ) {
   Node* newNode = head;
   while (newNode != NULL) {
     Node *next = newNode->next;
+    delete newNode->s;
     delete newNode;
     newNode = next;
   }
