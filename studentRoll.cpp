@@ -23,7 +23,7 @@ std::string StudentRoll::toString() const {
   Node *h = head;
 
   while (h != NULL){
-    str += "[" + h->s->toString() + "]";
+    str += h->s->toString();
     if (h->next != NULL){
       str += ",";
     }
